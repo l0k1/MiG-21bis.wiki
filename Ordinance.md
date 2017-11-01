@@ -12,3 +12,6 @@ Information on stuff that goes boom.
 |S-24   |Rocket      |Unguided      |     |        |                   |
 |Kh-66  |A/G         |Beam Rider    |10 km|2700 kmh|                   |
 |Kh-25MP|A/G         |Anti Radiation|60 km|1620 kmh|                   |
+|FAB-100|A/G         |Unguided      |     |        |Freefall bomb      |
+|FAB-250|A/G         |Unguided      |     |        |Freefall bomb      |
+|FAB-500|A/G         |Unguided      |     |        |Freefall bomb      |
