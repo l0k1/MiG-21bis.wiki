@@ -7,7 +7,7 @@ Information on stuff that goes boom.
 |R-27T1 |IR Missile  |Infrared      |63 km|Mach 4.5|Later variants only|
 |UB-16  |Rocket Pod  |N/A           |     |        |Fires S-5 rockets  |
 |UB-32  |Rocket Pod  |N/A           |     |        |Fires S-5 rockets  |
-|S-5    |Rocket      |Unguided      |5 km |300 m/s |                   |
+|S-5    |Rocket      |Unguided      |5 km |300 m/s |Fired from UB-16/32|
 |S-21   |Rocket      |Unguided      |     |        |                   |
 |S-24   |Rocket      |Unguided      |     |        |                   |
 |Kh-66  |A/G         |Beam Rider    |10 km|2700 kmh|                   |
