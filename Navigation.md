@@ -44,7 +44,7 @@ As you fly around, the azimuth and distance should continue to point towards tha
 
 Before flight, tune the radio channel presets via the dialogue in the F10 menu under the MiG-21 submenu. While in flight, ensure the RSBN/ARC switch on the left hand side of the cockpit is switched to ARC, and use the ADF panel on the right hand side of the cockpit to select which frequency to use. This panel has channels 1 through 9 available, and is located next to the comm radio which has a large orange knob in the shape of a cross.
 
-Some airports use two NDB's in order to help aircraft align with the runway. If the INBOUND/OUTBOUND switch is set to OUTBOUND, the ADF radio will automatically switch to the closer NDB after crossing the outer NDB when flying towards a runway. The outer NDB should remain tuned. *developers note: this is implemented wrong, and will be fixed in a future update*
+Some airports use two NDB's in order to help aircraft align with the runway. If the INBOUND/OUTBOUND switch is set to OUTBOUND, the ADF radio will automatically switch to the closer NDB after crossing the outer NDB when flying towards a runway. The outer NDB should remain tuned. *developers note: this is implemented wrong, and will be fixed in a future update. see [this issue for more info.](https://github.com/l0k1/MiG-21bis/issues/20)*
 
 To hear the ID of an NDB, switch the RSET/COMP switch located on the comm radio to COMP, and use the volume knob on the comm radio to set the volume.
 
