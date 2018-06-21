@@ -4,4 +4,5 @@ This project seeks to accurately emulate multiple MiG-21 variants, starting with
 
 ### Table of Contents
 
+[Ordinance](Navigation)
 [Navigation](Navigation)
