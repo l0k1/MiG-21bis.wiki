@@ -42,7 +42,7 @@ As you fly around, the azimuth and distance should continue to point towards tha
 
 ## Navigation using ADF
 
-Before flight, tune the radio channel presets via the dialogue in the F10 menu under the MiG-21 submenu. While in flight, use the ADF panel on the right hand side of the cockpit to select which frequency to use. This panel has channels 1 through 9 available, and is located next to the comm radio which has a large orange knob in the shape of a cross.
+Before flight, tune the radio channel presets via the dialogue in the F10 menu under the MiG-21 submenu. While in flight, ensure the RSBN/ARC switch on the left hand side of the cockpit is switched to ARC, and use the ADF panel on the right hand side of the cockpit to select which frequency to use. This panel has channels 1 through 9 available, and is located next to the comm radio which has a large orange knob in the shape of a cross.
 
 Some airports use two NDB's in order to help aircraft align with the runway. If the INBOUND/OUTBOUND switch is set to OUTBOUND, the ADF radio will automatically switch to the closer NDB after crossing the outer NDB when flying towards a runway. The outer NDB should remain tuned. *developers note: this is implemented wrong, and will be fixed in a future update*
 
@@ -52,7 +52,7 @@ To hear the ID of an NDB, switch the RSET/COMP switch located on the comm radio 
 
 Before flight, tune the radio channel presets via the dialogue in the F10 menu under the MiG-21 submenu.
 
-While in flight, ensure that the NAVIG/PROCEED/LANDING switch on the left side of the gunsight is set to either NAVIG or PROCEED. Set your VOR channel using the left knob on the VOR radio. If information is received from a ground radio station, the green lights on the radio will illuminate indicating whether bearing and/or distance information is being received. **Note that this input overrides and overwrites the internal navigation system.** If contact with a VOR is lost, **the internal navigation system will still point towards that VOR**, so be sure to use the green lights to make sure you are within range.
+While in flight, ensure that the NAVIG/PROCEED/LANDING switch on the left side of the gunsight is set to either NAVIG or PROCEED. Set the RSBN/ARC switch on the left side of the cockpit to RSBN. Set your VOR channel using the left knob on the VOR radio. If information is received from a ground radio station, the green lights on the radio will illuminate indicating whether bearing and/or distance information is being received. **Note that this input overrides and overwrites the internal navigation system.** If contact with a VOR is lost, **the internal navigation system will still point towards that VOR**, so be sure to use the green lights to make sure you are within range.
 
 Using ILS is very similar. Ensure that the NAVIG/PROCEED/LANDING is set to LANDING, and select your ILS channel using the right nob on the VOR radio. ILS will illuminate the green lights, and override the internal navigation system, just like the VOR would.
 
