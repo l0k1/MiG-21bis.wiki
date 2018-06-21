@@ -46,6 +46,8 @@ Before flight, tune the radio channel presets via the dialogue in the F10 menu u
 
 Some airports use two NDB's in order to help aircraft align with the runway. If the INBOUND/OUTBOUND switch is set to OUTBOUND, the ADF radio will automatically switch to the closer NDB after crossing the outer NDB when flying towards a runway. The outer NDB should remain tuned. *developers note: this is implemented wrong, and will be fixed in a future update*
 
+To hear the ID of an NDB, switch the RSET/COMP switch located on the comm radio to COMP, and use the volume knob on the comm radio to set the volume.
+
 ## Navigation using VOR/ILS
 
 Before flight, tune the radio channel presets via the dialogue in the F10 menu under the MiG-21 submenu.
@@ -53,3 +55,5 @@ Before flight, tune the radio channel presets via the dialogue in the F10 menu u
 While in flight, ensure that the NAVIG/PROCEED/LANDING switch on the left side of the gunsight is set to either NAVIG or PROCEED. Set your VOR channel using the left knob on the VOR radio. If information is received from a ground radio station, the green lights on the radio will illuminate indicating whether bearing and/or distance information is being received. **Note that this input overrides and overwrites the internal navigation system.** If contact with a VOR is lost, **the internal navigation system will still point towards that VOR**, so be sure to use the green lights to make sure you are within range.
 
 Using ILS is very similar. Ensure that the NAVIG/PROCEED/LANDING is set to LANDING, and select your ILS channel using the right nob on the VOR radio. ILS will illuminate the green lights, and override the internal navigation system, just like the VOR would.
+
+Volume is controlled by the volume knob on the VOR radio panel.
