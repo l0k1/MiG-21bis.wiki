@@ -45,5 +45,3 @@ The upper left dial shows distance for missile usage. The large central dial sho
 - distance when using rockets
 
 Which gauge to read depends on which switches have been selected, and the position of the AIR/GROUND switch (on the weapons panel).
-
-**note that not all distances and launch/breakoff lights are working as of yet**
